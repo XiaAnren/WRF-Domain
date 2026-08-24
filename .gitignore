@@ -1,0 +1,9 @@
+*
+
+!__init__.py
+!run.py
+!core.*.so
+
+!.gitignore
+!README.md
+!requirements.txt
